@@ -40,4 +40,29 @@
 </p>
 
 ---
+---
+
+## 🌐 Socials
+
+<p align="left">
+  <a href="https://instagram.com/chllaurelie" target="_blank">
+    <img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=red"/>
+  </a>
+
+  <a href="https://discord.com/users/cheresmich_31813" target="_blank">
+    <img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+  </a>
+
+  <a href="mailto:chellaurelia74@gmail.com" target="_blank">
+    <img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=blue"/>
+  </a>
+</p>
+
+---
+
+## 💡 Random
+
+> “Tormonitor ketua”
+
+---
 
